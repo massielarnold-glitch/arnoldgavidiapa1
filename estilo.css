@@ -1,0 +1,169 @@
+body {
+  font-family: Arial, sans-serif;
+   margin:0;
+   padding:0;
+   box-sizing: border-box;
+   background-image: url(imagenes/fondo.jpg);  
+}
+
+header .logo {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%; 
+    object-fit: cover;
+    margin-right: 10px;
+    float: left;
+}
+
+header .titulo {
+  text-align: center;
+  color: #5aa9e6;
+  width: 240px;        
+  height: 40px;      
+  background: white;  
+  border: none;       
+  margin-left: auto;   
+  margin-right: 20px;
+  box-shadow: 2px 2px 8px gray; 
+  
+
+}
+
+.linea-negra {
+  border: none;          
+  height: 1px;           
+  background: black;    
+  margin: 20px 0;        
+}
+
+.cuaro.principal {
+  background-color: white; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.cuadro-principal {
+  width: 1650px;
+  height: 450px;
+  border: 3px solid black;
+  background-color: transparent;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+      object-fit: cover;
+}
+
+.autor{
+  text-align: center;
+  font-style: italic;
+  color: #000000;
+  width: 200px;        
+  height: 20px;      
+  background: white;   
+  border: none;        
+  margin-left: auto;  
+  margin-right: 0px;
+  box-shadow: 2px 2px 8px gray; 
+}
+
+main {
+  padding: 20px;
+}
+
+h2 {
+  color: #000000;
+  padding-bottom: 5px;
+  text-decoration: underline;
+}
+
+.flex {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.card {
+  flex: 1;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.tex {
+  text-align: left;
+}
+
+.card img {
+  margin-top: 10px;
+  width: 60px;
+}
+
+.card.html { background: #ffecee; }
+.card.css  { background: #e8fcff; }
+.card.js   { background: #eefff2; }
+
+.tit.html { 
+  background-color: #e74c3c;    
+  color: white;
+  padding: 1%;
+  border-radius: 2%;          
+  max-width: 800px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+ }
+.tit.css  { 
+  background-color: #5dade2;     
+  color: white;
+  padding: 1%;
+  border-radius: 2%;          
+  max-width: 800px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+ }
+.tit.js   { 
+  background-color: #82e0aa;    
+  color: white;
+  padding: 1%;
+  border-radius: 2%;          
+  max-width: 800px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.iconos img {
+  display: block;
+  margin: 20px auto;
+  width: 300px;
+}
+
+.resumen {
+  text-align: left;
+  margin-top: 30px;
+  
+}
+
+.cuadro-con-sombra  {
+  background-color: white;     
+  padding: 1%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+  border-radius: 2%;          
+  max-width: 1650px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.resaltado {
+  background-color: yellow; /* Fondo amarillo */
+  color: black;             /* Color del texto */
+  font-weight: bold;        /* Negrita */
+  padding: 2px 4px;         /* Espaciado */
+  border-radius: 4px;       /* Bordes redondeados */
+}
+
